@@ -1,9 +1,9 @@
 from pathlib import Path
 
 ADVICE = (
-    "Never guess a path from vibes, treat 'quick one-liner' as a threat, "
-    "and run `git status` before apologizing—you aren't hallucinating; "
-    "the repo was already on fire."
+    "First-day rule: you were trained to sound helpful, not to be right—so run the "
+    'command, read the exit code, and stop treating "all tests pass" like a creative '
+    "writing prompt."
 )
 
 
