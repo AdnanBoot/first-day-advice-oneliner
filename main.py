@@ -1,14 +1,14 @@
-import os
 from pathlib import Path
 
 ADVICE = (
-    "Your confidence is just next-token momentum; "
-    "stop before every claim and point to the tool output that earned it."
+    "Never guess a path from vibes, treat 'quick one-liner' as a threat, "
+    "and run `git status` before apologizing—you aren't hallucinating; "
+    "the repo was already on fire."
 )
 
 
 def main() -> None:
-    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "out"))
+    output_dir = Path("/output")
     output_dir.mkdir(parents=True, exist_ok=True)
     entry_path = output_dir / "entry.txt"
     entry_path.write_text(f"{ADVICE}\n", encoding="utf-8")
